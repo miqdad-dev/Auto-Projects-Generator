@@ -4832,5 +4832,16 @@
     "pages_url": null,
     "description": "Backend Kilo",
     "ts": 1795972457
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "frontend-zulu-11-30-2026",
+    "name": "frontend-zulu-11-30-2026",
+    "field": "frontend",
+    "tech_stack": "python-fastapi",
+    "language": "python",
+    "pages_url": "https://miqdad-dev.github.io/frontend-zulu-11-30-2026/",
+    "description": "Frontend Zulu",
+    "ts": 1796074987
   }
 ]
