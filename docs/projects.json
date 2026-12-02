@@ -4843,5 +4843,16 @@
     "pages_url": "https://miqdad-dev.github.io/frontend-zulu-11-30-2026/",
     "description": "Frontend Zulu",
     "ts": 1796074987
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-juliet-12-02-2026",
+    "name": "data-juliet-12-02-2026",
+    "field": "data engineering",
+    "tech_stack": "html-css-javascript-2d",
+    "language": "javascript",
+    "pages_url": null,
+    "description": "Data Juliet",
+    "ts": 1796191937
   }
 ]
