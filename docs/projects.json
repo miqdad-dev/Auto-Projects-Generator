@@ -4865,5 +4865,16 @@
     "pages_url": null,
     "description": "Data Atlas",
     "ts": 1796294717
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-sierra-12-04-2026",
+    "name": "data-sierra-12-04-2026",
+    "field": "data science/ml",
+    "tech_stack": "html-css-javascript-2d",
+    "language": "javascript",
+    "pages_url": null,
+    "description": "Data Sierra",
+    "ts": 1796405359
   }
 ]
