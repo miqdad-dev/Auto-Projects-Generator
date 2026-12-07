@@ -4898,5 +4898,16 @@
     "pages_url": null,
     "description": "Algorithms Systems Delta",
     "ts": 1796578229
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-whiskey-12-07-2026",
+    "name": "data-whiskey-12-07-2026",
+    "field": "data science/ml",
+    "tech_stack": "python-fastapi",
+    "language": "python",
+    "pages_url": null,
+    "description": "Data Whiskey",
+    "ts": 1796681474
   }
 ]
