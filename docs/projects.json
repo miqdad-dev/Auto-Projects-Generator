@@ -4942,5 +4942,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-golf-12-11-2026/",
     "description": "Game Golf",
     "ts": 1796954735
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "game-xray-12-12-2026",
+    "name": "game-xray-12-12-2026",
+    "field": "game dev 3d",
+    "tech_stack": "html-css-javascript",
+    "language": "javascript",
+    "pages_url": "https://miqdad-dev.github.io/game-xray-12-12-2026/",
+    "description": "Game Xray",
+    "ts": 1797040642
   }
 ]
