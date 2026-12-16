@@ -4986,5 +4986,16 @@
     "pages_url": null,
     "description": "Data Lima",
     "ts": 1797313537
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "backend-charlie-12-16-2026",
+    "name": "backend-charlie-12-16-2026",
+    "field": "backend",
+    "tech_stack": "cpp-cmake",
+    "language": "c++",
+    "pages_url": null,
+    "description": "Backend Charlie",
+    "ts": 1797393521
   }
 ]
