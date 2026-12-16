@@ -4997,5 +4997,16 @@
     "pages_url": null,
     "description": "Backend Charlie",
     "ts": 1797393521
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "frontend-xray-12-16-2026",
+    "name": "frontend-xray-12-16-2026",
+    "field": "frontend",
+    "tech_stack": "html-css-javascript-3d",
+    "language": "javascript",
+    "pages_url": "https://miqdad-dev.github.io/frontend-xray-12-16-2026/",
+    "description": "Frontend Xray",
+    "ts": 1797448284
   }
 ]
