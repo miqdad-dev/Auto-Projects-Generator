@@ -5041,5 +5041,16 @@
     "pages_url": null,
     "description": "Algorithms Systems India",
     "ts": 1797691557
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-india-12-20-2026",
+    "name": "data-india-12-20-2026",
+    "field": "data science/ml",
+    "tech_stack": "python-ml",
+    "language": "python",
+    "pages_url": null,
+    "description": "Data India",
+    "ts": 1797778517
   }
 ]
