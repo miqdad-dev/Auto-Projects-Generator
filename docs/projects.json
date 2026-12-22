@@ -5063,5 +5063,16 @@
     "pages_url": null,
     "description": "Algorithms Systems Mike",
     "ts": 1797877070
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-quebec-12-22-2026",
+    "name": "data-quebec-12-22-2026",
+    "field": "data engineering",
+    "tech_stack": "cpp-cmake",
+    "language": "c++",
+    "pages_url": null,
+    "description": "Data Quebec",
+    "ts": 1797956170
   }
 ]
