@@ -5074,5 +5074,16 @@
     "pages_url": null,
     "description": "Data Quebec",
     "ts": 1797956170
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "game-hotel-12-23-2026",
+    "name": "game-hotel-12-23-2026",
+    "field": "game dev 3d",
+    "tech_stack": "python-ml",
+    "language": "python",
+    "pages_url": "https://miqdad-dev.github.io/game-hotel-12-23-2026/",
+    "description": "Game Hotel",
+    "ts": 1798041796
   }
 ]
