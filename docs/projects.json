@@ -5085,5 +5085,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-hotel-12-23-2026/",
     "description": "Game Hotel",
     "ts": 1798041796
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "game-lima-12-24-2026",
+    "name": "game-lima-12-24-2026",
+    "field": "game dev 2d",
+    "tech_stack": "cpp-cmake",
+    "language": "c++",
+    "pages_url": "https://miqdad-dev.github.io/game-lima-12-24-2026/",
+    "description": "Game Lima",
+    "ts": 1798127931
   }
 ]
