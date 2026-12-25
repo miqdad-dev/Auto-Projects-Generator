@@ -5096,5 +5096,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-lima-12-24-2026/",
     "description": "Game Lima",
     "ts": 1798127931
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "game-hotel-12-25-2026",
+    "name": "game-hotel-12-25-2026",
+    "field": "game dev 2d",
+    "tech_stack": "python-ml",
+    "language": "python",
+    "pages_url": "https://miqdad-dev.github.io/game-hotel-12-25-2026/",
+    "description": "Game Hotel",
+    "ts": 1798214507
   }
 ]
