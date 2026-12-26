@@ -5107,5 +5107,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-hotel-12-25-2026/",
     "description": "Game Hotel",
     "ts": 1798214507
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "algorithms-systems-oscar-12-26-2026",
+    "name": "algorithms-systems-oscar-12-26-2026",
+    "field": "algorithms/systems",
+    "tech_stack": "cpp-cmake",
+    "language": "c++",
+    "pages_url": null,
+    "description": "Algorithms Systems Oscar",
+    "ts": 1798298578
   }
 ]
