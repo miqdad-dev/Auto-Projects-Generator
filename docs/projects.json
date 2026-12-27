@@ -5118,5 +5118,16 @@
     "pages_url": null,
     "description": "Algorithms Systems Oscar",
     "ts": 1798298578
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "game-india-12-27-2026",
+    "name": "game-india-12-27-2026",
+    "field": "game dev 2d",
+    "tech_stack": "php-basic",
+    "language": "php",
+    "pages_url": "https://miqdad-dev.github.io/game-india-12-27-2026/",
+    "description": "Game India",
+    "ts": 1798386339
   }
 ]
