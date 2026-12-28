@@ -5129,5 +5129,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-india-12-27-2026/",
     "description": "Game India",
     "ts": 1798386339
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "algorithms-systems-charlie-12-28-2026",
+    "name": "algorithms-systems-charlie-12-28-2026",
+    "field": "algorithms/systems",
+    "tech_stack": "html-css-javascript",
+    "language": "javascript",
+    "pages_url": null,
+    "description": "Algorithms Systems Charlie",
+    "ts": 1798486234
   }
 ]
