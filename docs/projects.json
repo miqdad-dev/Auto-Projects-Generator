@@ -5173,5 +5173,16 @@
     "pages_url": "https://miqdad-dev.github.io/game-papa-12-31-2026/",
     "description": "Game Papa",
     "ts": 1798735812
+  },
+  {
+    "owner": "miqdad-dev",
+    "repo": "data-alpha-01-01-2027",
+    "name": "data-alpha-01-01-2027",
+    "field": "data engineering",
+    "tech_stack": "html-css-javascript",
+    "language": "javascript",
+    "pages_url": null,
+    "description": "Data Alpha",
+    "ts": 1798822666
   }
 ]
